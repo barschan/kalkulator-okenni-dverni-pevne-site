@@ -1,0 +1,1 @@
+# kalkulator-okenni-dverni-pevne-site
