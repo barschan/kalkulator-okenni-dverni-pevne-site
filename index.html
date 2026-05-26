@@ -373,10 +373,8 @@ input[type=number] { -moz-appearance: textfield; }
       </div>
       <div style="grid-column:span 2">
         <h3 style="font-size:12px;font-weight:600;color:var(--gray-600);margin-bottom:8px">Google Sheets</h3>
-        <div style="display:flex;gap:8px;align-items:flex-end">
-          <div style="flex:1"><input type="text" id="sheets-url" value="https://script.google.com/macros/s/AKfycbzVa6CZUSWxuYf3Zo8BbQDcDrzc-1s24JHPph9Ng7AX1RDWDO-6J8LQb0lfjSCw4W6p/exec"></div>
-          <button class="btn btn-primary btn-sm" onclick="saveToSheets()" id="sheets-btn" style="white-space:nowrap">☁ Uložit do Google tabulky</button>
-        </div>
+        <button class="btn btn-primary btn-sm" onclick="saveToSheets()" id="sheets-btn">☁ Uložit do Google tabulky</button>
+        <input type="hidden" id="sheets-url" value="https://script.google.com/macros/s/AKfycbzVa6CZUSWxuYf3Zo8BbQDcDrzc-1s24JHPph9Ng7AX1RDWDO-6J8LQb0lfjSCw4W6p/exec">
         <div id="sheets-status" class="status"></div>
       </div>
     </div>
